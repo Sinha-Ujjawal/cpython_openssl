@@ -5,8 +5,8 @@ NUM_CORES    := $(shell getconf _NPROCESSORS_ONLN 2>/dev/null || echo 2)
 all: $(BUILD_DIR)/openssl $(BUILD_DIR)/cpython
 
 $(BUILD_DIR)/openssl: openssl/VERSION.dat
-	cd openssl &&                                                      \
-		./Configure no-shared -fPIC --prefix="$(BUILD_DIR)/openssl" && \
+	cd openssl &&                                                              \
+		./Configure no-shared -fPIC --prefix="$(BUILD_DIR)/openssl" -static && \
 		$(MAKE) -j$(NUM_CORES) && $(MAKE) install
 
 $(BUILD_DIR)/cpython: ./cpython/Include/patchlevel.h
