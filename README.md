@@ -1,6 +1,9 @@
 # cpython_openssl
 
-Motiviation of this github repository is to create a simple [Makefile](https://en.wikipedia.org/wiki/Make_(software)) to build [Python](https://www.python.org) binary which statically links to [Openssl](https://www.openssl.org/)
+Motiviation of this github repository is to create a simple [Makefile](https://en.wikipedia.org/wiki/Make_(software)) to build Portable [Python](https://www.python.org) binary.
+
+Packages-
+- [Openssl](https://www.openssl.org/)
 
 ## Usage
 
