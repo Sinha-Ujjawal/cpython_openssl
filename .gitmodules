@@ -1,0 +1,6 @@
+[submodule "cpython"]
+	path = cpython
+	url = https://github.com/python/cpython.git
+[submodule "openssl"]
+	path = openssl
+	url = https://github.com/openssl/openssl.git
