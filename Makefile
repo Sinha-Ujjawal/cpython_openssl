@@ -44,6 +44,7 @@ $(BUILD_DIR)/cpython: ./cpython/Include/patchlevel.h $(BUILD_DIR)/openssl
 	cd cpython && \
 		./configure --enable-optimizations \
 			--prefix="$(BUILD_DIR)/cpython" \
+			--with-lto=full \
 			--with-openssl="$(BUILD_DIR)/openssl" \
 			OPENSSL_LDFLAGS="-L$(BUILD_DIR)/openssl/lib" \
 			OPENSSL_LIBS="-lssl -lcrypto $(OPENSSL_SYS_LIBS)" \
